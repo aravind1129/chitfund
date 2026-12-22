@@ -1,0 +1,39 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/chitdb
+    username: username
+    password: password
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    show-sql: true
+  flyway:
+    enabled: true
+
+server:
+  port: 8081
+
+app:
+  jwt:
+    secret: secret
+  admin:
+    phone: admin
+    password: password
+  upi:
+    vpa: yourbusiness@upi            # the UPI id members pay to
+    payee: Your Business Name
+  business:
+    name: Your Business Name
+
+springdoc:
+  api-docs:
+    enabled: true
+  swagger-ui:
+    enabled: true
+
+reminder:
+  lead-days: 2
+  interval-days: 2
+  cron: "0 0 9 * * *"      # every day at 09:00
+
+  
